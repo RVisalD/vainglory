@@ -12,7 +12,7 @@ const ROLE_ICONS: Record<string, string> = {
 
 export default function App() {
   const dialogRef = useRef<HTMLDialogElement>(null)
-  const [players, setPlayers] = useState<string[]>(Array(6).fill(""))
+  const [players, setPlayers] = useState<string[]>(["Brathna", "Chhorng", "Oudom", "Phearun", "Vira", "Visal"])
   const [teamA, setTeamA] = useState<Team | null>(null)
   const [teamB, setTeamB] = useState<Team | null>(null)
   const [animateTeams, setAnimateTeams] = useState(false)
